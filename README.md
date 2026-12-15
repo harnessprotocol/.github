@@ -5,7 +5,7 @@ health files.
 
 - **Org profile README** → [`profile/README.md`](profile/README.md) — rendered at
   [github.com/harnessprotocol](https://github.com/harnessprotocol).
-- **Banner asset** → [`profile/assets/banner.svg`](profile/assets/banner.svg)
+- **Banner asset** → [`profile/assets/banner.png`](profile/assets/banner.png)
 
 Looking for the protocol itself? See
 [harnessprotocol/harness-protocol](https://github.com/harnessprotocol/harness-protocol)
